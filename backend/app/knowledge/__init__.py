@@ -1,0 +1,13 @@
+from app.knowledge.course_data import (
+    COURSE_KNOWLEDGE,
+    RESOURCE_TYPE_META,
+    COGNITIVE_STYLE_META,
+    LEARNING_PACE_META,
+)
+
+__all__ = [
+    "COURSE_KNOWLEDGE",
+    "RESOURCE_TYPE_META",
+    "COGNITIVE_STYLE_META",
+    "LEARNING_PACE_META",
+]
